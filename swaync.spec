@@ -1,5 +1,5 @@
 Name:		swaync
-Version:	0.12.2
+Version:	0.12.6
 Release:	1
 Source0:	https://github.com/ErikReider/SwayNotificationCenter/archive/v%{version}/%{name}-%{version}.tar.gz
 Summary:	A simple GTK based notification daemon for any Wayland compositor
@@ -24,7 +24,7 @@ BuildRequires:	pkgconfig(scdoc)
 A simple notification daemon with a GTK gui for notifications and the control center.
 
 %prep
-%autosetup -p1 -n SwayNotificationCenter-%{version}
+%autosetup -p1 -n SwayNotificationCenter-0.12.6
 
 %files
 %{_sysconfdir}/xdg/swaync
