@@ -33,6 +33,7 @@ A simple notification daemon with a GTK gui for notifications and the control ce
 %{_datadir}/bash-completion/completions/swaync
 %{_datadir}/bash-completion/completions/swaync-client
 %{_datadir}/dbus-1/services/org.erikreider.swaync.service
+%{_datadir}/dbus-1/services/org.erikreider.swaync.cc.service
 %{_datadir}/fish/vendor_completions.d/swaync-client.fish
 %{_datadir}/fish/vendor_completions.d/swaync.fish
 %{_datadir}/glib-2.0/schemas/org.erikreider.swaync.gschema.xml
